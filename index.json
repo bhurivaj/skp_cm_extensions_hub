@@ -56,6 +56,14 @@
       "repo": "bhurivaj/skp_cm_guy_line",
       "description": "คำนวณจำนวนถังน้ำถ่วงสลิงรั้งนั่งร้าน (EN 13782) + วางสัญลักษณ์ + พิมพ์รายการคำนวณ",
       "files": ["skp_cm_guy_line.rb", "skp_cm_guy_line/"]
+    },
+    {
+      "id": "skp_cm_scaffold_generator",
+      "name": "SKP CM Scaffold Generator",
+      "author": "Bhurivaj Padcharaditthakul",
+      "repo": "bhurivaj/skp_cm_scaffold_generator",
+      "description": "ลากวางนั่งร้าน ringlock (เสา / คาน / ค้ำยัน) ด้วยชิ้นส่วนจริงจาก Component Library — ต้องใช้ Component Library ≥ 0.4.0",
+      "files": ["skp_cm_scaffold_generator.rb", "skp_cm_scaffold_generator/"]
     }
   ]
 }
